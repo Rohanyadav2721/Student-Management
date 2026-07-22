@@ -41,5 +41,5 @@ operators - Built-in functions (`max()`, `min()`)
 
 ## Author
 
-**Name:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
-**GitHub:** \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+**Name:** Rohan
+**GitHub:** https://github.com/Rohanyadav2721
